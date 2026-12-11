@@ -1,0 +1,27 @@
+body{
+    background-color: lightgrey;
+    margin: 0px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+header{
+    text-align: center;
+    width: 100vw;
+    font-size:30px;
+    background-color: rgb(179, 179, 179);
+    margin-top: 0px;
+    padding-top: 0px;
+}
+.graph{
+    width: 400px;
+    height: 400px;
+}
+p, h2, button{
+    margin-left: 5vw;
+}
+p, h2{
+    margin-right: 5vw;
+}
+p, button{
+    font-size: 20px;
+}

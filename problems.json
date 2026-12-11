@@ -1,0 +1,464 @@
+[
+    {
+        "Title": "1. Algebraic Limits: Polynomial",
+        "Problem": [
+            "`lim_(x->-9)(x^2+8x-9)/(2x^2+24x+54)`"
+        ],
+        "Answer": [
+            "`5/6`"
+        ]
+    },
+    {
+        "Title": "2. Algebraic Limits: Polynomial",
+        "Problem": [
+            "`lim_(x->3)(x^2+10x+24)/(x-3)`"
+        ],
+        "Answer": [
+            "`oo`"
+        ]
+    },
+    {
+        "Title": "3. Algebraic Limits: Polynomial",
+        "Problem": [
+            "`lim_(x->-2)(x+2)/(x^2+13x+22)`"
+        ],
+        "Answer": [
+            "`1/9`"
+        ]
+    },
+    {
+        "Title": "4. Algebraic Limits: Polynomial",
+        "Problem": [
+            "`lim_(x->5)(x^2+x-12)/(x^2-12x+35)`"
+        ],
+        "Answer": [
+            "`oo`"
+        ]
+    },
+    {
+        "Title": "5. Algebraic Limits: Fractional",
+        "Problem": [
+            "`lim_(x->3)(1/(x-2)-x/(3x^2-24))/(x-3)`"
+        ],
+        "Answer": [
+            "`14/3`"
+        ]
+    },
+    {
+        "Title": "6. Algebraic Limits: Fractional",
+        "Problem": [
+            "`lim_(x->5)((x^2-4)/(x+2)-x^2/(x^2-20))/(x^2+25)`"
+        ],
+        "Answer": [
+            "`-1/25`"
+        ]
+    },
+    {
+        "Title": "7. Algebraic Limits: Radicals",
+        "Problem": [
+            "`lim_(x->2)(sqrt(x^2+3)-sqrt(7))/(x-2)`"
+        ],
+        "Answer": [
+            "`2/sqrt(7)`"
+        ]
+    },
+    {
+        "Title": "8. Algebraic Limits: Radicals",
+        "Problem": [
+            "`lim_(x->-6)(sqrt(x+5)-sqrt(x^2-16))/(x+10)`"
+        ],
+        "Answer": [
+            "`DNE`"
+        ]
+    },
+    {
+        "Title": "9. Algebraic Limits: Radicals",
+        "Problem": [
+            "`lim_(x->-1)(sqrt(x+3)-sqrt(x^3+8))/(x^2+5x+7)`"
+        ],
+        "Answer": [
+            "`(sqrt(2)-sqrt(7))/3`"
+        ]
+    },
+    {
+        "Title": "10. Algebraic Limits: Special Cases",
+        "Problem": [
+            "`lim_(x->0)(sin(5x))/3+(x^2-x+6)/(x+4)`"
+        ],
+        "Answer": [
+            "`19/10` or `1.9`"
+        ]
+    },
+    {
+        "Title": "11. Algebraic Limits: Special Cases",
+        "Problem": [
+            "`lim_(x->0)(2-cos(5x))/(2x)`"
+        ],
+        "Answer": [
+            "`0`"
+        ]
+    },
+    {
+        "Title": "12. Algebraic Limits: Piecewise",
+        "Problem": [
+            "`f(x)={[5x^2+8x,x < 2],[x^2+6x+20,x > 2]:}`",
+            "Find `lim_(x->2) f(x)`<br>",
+            "If `lim_(x->2) f(x) = DNE`, find",
+            "a. `lim_(x->2^-) f(x)`",
+            "b. `lim_(x->2^+) f(x)`"
+        ],
+        "Answer": [
+            "`36`"
+        ]
+    },
+    {
+        "Title": "13. Algebraic Limits: Piecewise",
+        "Problem": [
+            "`f(x)={[sqrt(x^3+2x^2+79),x < -2],[x^2+9x+5,x > -2]:}`",
+            "Find `lim_(x->-5) f(x)`<br>",
+            "If `lim_(x->-5) f(x) = DNE`, find",
+            "a. `lim_(x->-5^-) f(x)`",
+            "b. `lim_(x->-5^+) f(x)`"
+        ],
+        "Answer": [
+            "`2`"
+        ]
+    },
+    {
+        "Title": "14. Algebraic Limits: Piecewise",
+        "Problem": [
+            "`f(x)={[(x^2+5x+6)/(x+3),x >= -3],[(3x^2+7x-6)/(x^2-x-12),x < -3]:}`",
+            "Find `lim_(x->-3) f(x)`<br>",
+            "If `lim_(x->-3) f(x) = DNE`, find",
+            "a. `lim_(x->-3^-) f(x)`",
+            "b. `lim_(x->-3^+) f(x)`"
+        ],
+        "Answer": [
+            "a. `11/7`",
+            "b. `-1`"
+        ]
+    },
+    {
+        "Title": "15. Algebraic Limits: Piecewise",
+        "Problem": [
+            "`f(x)={[sqrt(x^2-7x+10),x >= 3],[x^3-3x,x < 3]:}`",
+            "Find `lim_(x->3) f(x)`<br>",
+            "If `lim_(x->3) f(x) = DNE`, find",
+            "a. `lim_(x->3^-) f(x)`",
+            "b. `lim_(x->3^+) f(x)`"
+        ],
+        "Answer": [
+            "a. `18`",
+            "b. `DNE`"
+        ]
+    },
+    {
+        "Title": "16. Algebraic Limits: Approaching Infinity",
+        "Problem": [
+            "`lim_(x->oo)(9x^4+6x^3-17x+19)/(18x^4-19x^2-2x)`"
+        ],
+        "Answer": [
+            "`1/2`"
+        ]
+    },
+    {
+        "Title": "17. Algebraic Limits: Approaching Infinity",
+        "Problem": [
+            "`lim_(x->oo)(3x^2-9x+5)/(5x^3-15x-9)`"
+        ],
+        "Answer": [
+            "`0`"
+        ]
+    },
+    {
+        "Title": "18. Algebraic Limits: Approaching Infinity",
+        "Problem": [
+            "`lim_(x->oo)(2x^3+5x)/(x^2-5)`"
+        ],
+        "Answer": [
+            "`oo`"
+        ]
+    },
+    {
+        "Title": "19. Algebraic Continuity",
+        "Problem": [
+            "`f(x)=(x^3+4x^2-11x-30)/(x^2+5x+6)`",
+            "Find every discontinuity of `f(x)` and the limit approaching each discontinuity(from both sides if needed)"
+        ],
+        "Answer": [
+            "`lim_(x->-2) = 15`",
+            "`lim_(x->-3) = oo`"
+        ]
+    },
+    {
+        "Title": "20. Algebraic Continuity",
+        "Problem": [
+            "`f(x)=(x^2-4x-45)/(3x^2-18-81)`",
+            "Find every discontinuity of `f(x)` and the limit approaching each discontinuity(from both sides if needed)"
+        ],
+        "Answer": [
+            "`lim_(x->9) = 7/6`",
+            "`lim_(x->-3) = oo`"
+        ]
+    },
+    {
+        "Title": "21. Algebraic Continuity",
+        "Problem": [
+            "`f(x)=(2x^2+6x-8)/(3x^2+9x-12)`",
+            "Find every discontinuity of `f(x)` and the limit approaching each discontinuity(from both sides if needed)"
+        ],
+        "Answer": [
+            "`lim_(x->1) = 2/3`",
+            "`lim_(x->-4) = 2/3`"
+        ]
+    },
+    {
+        "Title": "22. Algebraic Continuity",
+        "Problem": [
+            "`f(x)=(sqrt(x^2-16)+x)/(x^2-x-6)`",
+            "Find every discontinuity of `f(x)` and the limit approaching each discontinuity(from both sides if needed)"
+        ],
+        "Answer": [
+            "`lim_(x->4^+) = 2/3`",
+            "`lim_(x->4^-) = DNE`",
+            "`lim_(x->-4^+) = DNE`",
+            "`lim_(x->-4^-) = -2/7`"
+        ]
+    },
+    {
+        "Title": "23. Algebraic Continuity",
+        "Problem": [
+            "`f(x)=(sqrt(x^3-8))/(x^2-x-6)`",
+            "Find every discontinuity of `f(x)` and the limit approaching each discontinuity(from both sides if needed)"
+        ],
+        "Answer": [
+            "`lim_(x->4^+) = DNE`",
+            "`lim_(x->4^-) = oo`"
+        ]
+    },
+    {
+        "Title": "24. Algebraic Continuity: Piecewise",
+        "Problem": [
+            "`f(x)={[3x^2+5x+9,x <= -1],[2x^3-15x-21,x > -1]:}`",
+            "Find every discontinuity of `f(x)` and the limit approaching each discontinuity(from both sides if needed)"
+        ],
+        "Answer": [
+            "N/A"
+        ]
+    },
+    {
+        "Title": "25. Algebraic Continuity: Piecewise",
+        "Problem": [
+            "`f(x)={[(x^2-2x-15)/(x^2-4x-21),x <= 4],[sqrt(x^2-1),x > 4]:}`",
+            "Find every discontinuity of `f(x)` and the limit approaching each discontinuity(from both sides if needed)"
+        ],
+        "Answer": [
+            "`lim_(x->-3) = 4/5`",
+            "`lim_(x->4^-) = 1/3`",
+            "`lim_(x->4^+) = sqrt(15)`"
+        ]
+    },
+    {
+        "Title": "26. Algebraic Continuity: Piecewise",
+        "Problem": [
+            "`f(x)={[(cos(2x)tan(2x))/x,x < 0],[sqrt(-x^2+16),x >= 0]:}`",
+            "Find every discontinuity of `f(x)` and the limit approaching each discontinuity(from both sides if needed)"
+        ],
+        "Answer": [
+            "`lim_(x->0^-) = 2`",
+            "`lim_(x->0^+) = 4`",
+            "`lim_(x->4^-) = 0`",
+            "`lim_(x->4^+) = DNE`"
+        ]
+    },
+    {
+        "Title": "27. Graphic Continuities",
+        "Problem": [
+            "<div class='graph' id='graph'></div>",
+            "<img src=`x` onerror='draw_graph(`graph`, { domain: [-10, 10] }, { domain: [-10, 10] }, [[`((x+3)(x-7)(x+2)(x-3))/((x+3)(x+2)(x+5)(x-1))`, [`oo`, -3.02]],[`((x+3)(x-7)(x+2)(x-3))/((x+3)(x+2)(x+5)(x-1))`, [-2.98, -2.05]], [`((x+3)(x-7)(x+2)(x-3))/((x+3)(x+2)(x+5)(x-1))`, [-1.95, `oo`]]]);this.remove();'>",
+            "Identify each discontinuity as their respective type as well as any asymptotes."
+        ],
+        "Answer": [
+            "Infinite discontinuity at `x=-5`",
+            "Removeable discontinuity at `x=-3`",
+            "Removeable discontinuity at `x=-2`",
+            "Infinite discontinuity at `x=1`",
+            "Vertical asymptotes at `x=-5, x=1`",
+            "Horizontal asymotote of `y=0`"
+        ]
+    },
+    {
+        "Title": "28. Graphic Continuities",
+        "Problem": [
+            "<div class='graph' id='graph'></div>",
+            "<img src=`x` onerror='draw_graph(`graph`, { domain: [-10, 10] }, { domain: [-10, 10] }, [[`((x+6)(x+2))^(1/2)`, [`oo`, -6]], [`(1/2)(x+4)^2-4`, [-6, -2]], [`((x+6)(x+2))^(1/2)`, [-2, -.1]], [`((x+6)(x+2))^(1/2)`, [.1, 3]], [`-5x+15+(45)^(1/2)`, [3, 4]], [`3/(x-6)+2`, [4, `oo`]]]);this.remove();'>",
+            "Identify each discontinuity as their respective type as well as any asymptotes."
+        ],
+        "Answer": [
+            "Jump discontinuity at `x=-6`",
+            "Jump discontinuity at `x=-2`",
+            "Removable discontinuity at `x=0`",
+            "Jump discontinuity at `x=4`",
+            "Infinite discontinuity at `x=6`",
+            "Vertical asymptote at `x=6`",
+            "Horizontal asymotote of `y=2`"
+        ]
+    },
+    {
+        "Title": "29. Graphic Continuities",
+        "Problem": [
+            "<div class='graph' id='graph'></div>",
+            "<img src=`x` onerror='draw_graph(`graph`, { domain: [-10, 10] }, { domain: [-10, 10] }, [[`((1/3)x^3+5x^2+21x)/5+5`, [`oo`, -2]], [`5(x+2)(x+1)`, [-2, -.69365]], [`1/((2.718281828)^x)`, [-.69365, 1]], [`sin(3.14159265*x)+x-.6321206`, [1, 5]], [`-1/(x-7)+3.865`, [5, 6.25]], [`1/(x-5.5)+3.865`, [6.25, 8]], [`1/(x-7.765533411)`, [8, `oo`]]]);this.remove();'>",
+            "Identify each discontinuity as their respective type as well as any asymptotes."
+        ],
+        "Answer": [
+            "Horizontal asymptote of `y=0`"
+        ]
+    },
+    {
+        "Title": "30. Related Rates",
+        "Problem": [
+            "The radius of a circle is increasing at a rate of `2.4 \"in\"` per second. At what rate is the area increasing when the radius is `10 \"in\"`?"
+        ],
+        "Answer": ["`48π (\"in\"^2)/s`"]
+    },
+    {
+        "Title": "31. Related Rates",
+        "Problem": [
+            "The radius of a sphere is increasing at a constant rate of `.4 (ft)/(min)`. At the time when the radius of the sphere is `15 ft`, what is the rate of increase of the volume?"
+        ],
+        "Answer": ["`360π (ft^3)/(min)`"]
+    },
+    {
+        "Title": "32. Related Rates",
+        "Problem": [
+            "A point moves along a curve `y = sqrt(x)` in such a way that the y value is increasing at a rate of `7 (un)/s`. At what rate is x changing when `x = 4`?"
+        ],
+        "Answer": ["`28 (un)/s`"]
+    },
+    {
+        "Title": "33. Related Rates",
+        "Problem": [
+            "A balloon rises vertically at a rate of `35 m/s`. A person on the ground `20 m` away from the spot below the rising balloon watches it the balloon ascend; at what rate is the distance between the balloon an the observer changing when the balloon is `80 m` above the ground?"
+        ],
+        "Answer": ["`(140sqrt(17))/17 m/s` or `35.95 m/s`"]
+    },
+    {
+        "Title": "34. Related Rates",
+        "Problem": [
+            "A man `2 m` tall walks away from a lamppost whose light is `10 m` above the ground. If he walks at a speed of `2.5 m/s`, at what rate is his shadow growing when he is `20 m` from the lamppost?"
+        ],
+        "Answer": ["`5/8 m/s`"]
+    },
+    {
+        "Title": "35. Related Rates",
+        "Problem": [
+            "A boat is being pulled toward a pier by means of a taut cable. If the boat is `15 ft` below the level of the pier and the cable is pulled in at a rate of `20 (ft)/s`, how fast is the boat moving when it is at `13 ft` from the base of the pier?"
+        ],
+        "Answer": ["`(20sqrt(394))/13 (ft)/s` or `30.54 (ft)/s`"]
+    },
+    {
+        "Title": "36. Related Rates",
+        "Problem": [
+            "A car, traveling at `20 m/s`, crosses a bridge over a canal `15 s` before a boat traveling `10 m/s` passes under the bridge. The canal and the road are straight and right angles to each other. At what rate are the car and boat separating `15 s` after the boat passes under the bridge?"
+        ],
+        "Answer": ["`(90sqrt(17))/17 m/s` or `21.83 m/s`"]
+    },
+    {
+        "Title": "37. Related Rates",
+        "Problem": [
+            "A ladder `17 ft` in length leans against a vertical wall, with the bottom of the ladder `8 ft` from the wall on a horizontal floor. If at that time the ladder is being pulled away at a rate of `1.5 (ft)/s`, at what rate does the top of the ladder slip down the wall."
+        ],
+        "Answer": ["`-4/5 (ft)/s`"]
+    },
+    {
+        "Title": "38. Related Rates",
+        "Problem": [
+            "The volume of a sphere with radius `r` is `V = 4/3πr^3`. At the time when the volume is thrice the numerical rate of the radius, what is the volume?"
+        ],
+        "Answer": ["`sqrt(3)/(2sqrt(π))` or `.489`"]
+    },
+    {
+        "Title": "39. Related Rates",
+        "Problem": [
+            "A clown is blowing up a bubble which is in the shape of a sphere. If it is inflated at the rate of `6 (ft^3)/(min)`, what is the volume of the bubble when the bubble is increasing at a rate of `8 (\"in\")/min`"
+        ],
+        "Answer": ["`(36sqrt(π))/π ft^3` or `20.31 ft^3`"]
+    },
+    {
+        "Title": "40. Related Rates",
+        "Problem": [
+            "Sand is falling off a conveyor onto a conical pile at a rate of `12 (ft^3)/(min)`. The diameter of the base of the cone is thrice the altitude. At what rate is the height of the pile changing when it is `18 ft` high?"
+        ],
+        "Answer": ["`4/(243π) (ft)/(mi)n` or `.0052 (ft)/(min)`"]
+    },
+    {
+        "Title": "41. Related Rates",
+        "Problem": [
+            "A tight rope is stretched `35 ft` above the ground between buildings `A` and `B`, which are `70 ft` apart. A tightrope walker, walking at a constant rate of `3 (ft)/s` from `A` to `B`, is illuminated by a spotlight `100 ft` higher than the tightrope. How fast is the shadow of the tightrope walker's feet moving along the ground when she is midway between the buildings?"
+        ],
+        "Answer": ["`81/20 (ft)/s` or `4.05 (ft)/s`"]
+    },
+    {
+        "Title": "42. Related Rates",
+        "Problem": [
+            "In a right triangle with a hypotenuse of 17 and variable arm lengths where `theta` is opposite the height, `theta` is increasing at a constant rate of `4 (rad)/(min)`. At what rate is the height of the triangle increasing when the height is 15?"
+        ],
+        "Answer": ["`32 (un)/(min)`"]
+    },
+    {
+        "Title": "43. Related Rates",
+        "Problem": [
+            "The radius of a sphere is increasing at a rate of `1.5 m/s`. In terms of the surface area `A`, what is the rate of change of the volume of the sphere?"
+        ],
+        "Answer": ["`1.5A m^3/s`"]
+    },
+    {
+        "Title": "44. Graphic Critical/Inflection",
+        "Problem": [
+            "<div class='graph' id='graph'></div>",
+            "<img src=`x` onerror='draw_graph(`graph`, { domain: [-10, 10] }, { domain: [-10, 10] }, [[`((1/30)x^6-(1/10)x^5-(31/12)x^4+(16/3)x^3+30x^2-(1496/15)x)/150+2`, 0]]);this.remove();'><br>",
+            "(Round to the nearest whole number) Find the x-coordinates of any",
+            "a. Local mins",
+            "b. Local maxes",
+            "c. Points of inflection",
+            "d. Intervals where it is increasing",
+            "e. Intervals where it is decreasing",
+            "f. Intervals where it is concave up",
+            "g. Intervals where it is concave down"
+        ],
+        "Answer": [
+            "a. `-6, 7`",
+            "b. `-3`",
+            "c. `-5, -1, 2, 6`",
+            "d. `(-6, -3)uu(7, oo)`",
+            "e. `(-oo, -3)uu(-3, 7)`",
+            "f. `(-oo, -5)uu(-1, 2)uu(6, oo)`",
+            "g. `(-5, -1)uu(2, 6)`"
+        ]
+    },
+    {
+        "Title": "45. Graphic Critical/Inflection",
+        "Problem": [
+            "<div class='graph' id='graph'></div>",
+            "<img src=`x` onerror='draw_graph(`graph`, { domain: [-10, 10] }, { domain: [-10, 10] }, [[`((1/90)x^10-(87/56)x^8+(15/7)x^7+72x^6-144x^5-(4672/3)x^4+3840x^3+14342x^2-20000x)/100000+5`, 0]]);this.remove();'><br>",
+            "(Round to the nearest whole number) Find the x-coordinates of any",
+            "a. Local mins",
+            "b. Local maxes",
+            "c. Points of inflection",
+            "d. Intervals where it is increasing",
+            "e. Intervals where it is decreasing",
+            "f. Intervals where it is concave up",
+            "g. Intervals where it is concave down"
+        ],
+        "Answer": [
+            "a. `-9, 1, 7`",
+            "b. `-2, 5`",
+            "c. `-8, -1, 3, 6`",
+            "d. `(-9, -2)uu(1, 5)uu(7, oo)`",
+            "e. `(-oo, -9)uu(-2, 1)uu(5, 7)`",
+            "f. `(-oo, -8)uu(-1, 3)uu(6, oo)`",
+            "g. `(-8, -1)uu(3, 6)`"
+        ]
+    }
+]
